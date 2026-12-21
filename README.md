@@ -1,5 +1,6 @@
 # 🧠 NeuroVision-BrainXAI
 ### Explainable Deep Learning for Brain MRI Tumor Classification
+Live Demo: https://neurovision-brainxai-nfxrxkg9zgccu4bfuer994.streamlit.app/
 <img width="638" height="313" alt="images (11)" src="https://github.com/user-attachments/assets/17d70d22-9a95-45e1-b7a6-6855fc67f7b2" />
 
 
