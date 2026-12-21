@@ -1,6 +1,32 @@
 # 🧠 NeuroVision-BrainXAI
 ### Explainable Deep Learning for Brain MRI Tumor Classification
 
+# 🧠 NeuroVision-BrainXAI
+
+<p align="center">
+  <img src="https://placehold.co/1200x450/071426/00D9FF?text=NEUROVISION+%7C+BRAIN+XAI&font=montserrat" width="100%" alt="NeuroVision BrainXAI banner"/>
+</p>
+
+<p align="center">
+  <b>Explainable Deep Learning for Brain MRI Tumor Classification</b>
+</p>
+
+<p align="center">
+  An AI-powered brain MRI analysis platform combining Deep Learning, Computer Vision and Explainable AI.
+</p>
+
+<p align="center">
+  <img src="https://img.shields.io/badge/Python-3.x-blue?logo=python" />
+  <img src="https://img.shields.io/badge/TensorFlow-Keras-orange?logo=tensorflow" />
+  <img src="https://img.shields.io/badge/Streamlit-Application-FF4B4B?logo=streamlit" />
+  <img src="https://img.shields.io/badge/Deep%20Learning-CNN%20%7C%20ResNet50-purple" />
+  <img src="https://img.shields.io/badge/Explainable%20AI-Grad--CAM-brightgreen" />
+</p>
+
+---
+
+## 🧠 Project Overview
+
 <p align="center">
   <b>An AI-powered brain MRI analysis platform combining Deep Learning, Computer Vision and Explainable AI.</b>
 </p>
