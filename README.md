@@ -1,16 +1,6 @@
 # 🧠 NeuroVision-BrainXAI
 ### Explainable Deep Learning for Brain MRI Tumor Classification
 
-# 🧠 NeuroVision-BrainXAI
-
-<p align="center">
-  <img src="https://placehold.co/1200x450/071426/00D9FF?text=NEUROVISION+%7C+BRAIN+XAI&font=montserrat" width="100%" alt="NeuroVision BrainXAI banner"/>
-</p>
-
-<p align="center">
-  <b>Explainable Deep Learning for Brain MRI Tumor Classification</b>
-</p>
-
 <p align="center">
   An AI-powered brain MRI analysis platform combining Deep Learning, Computer Vision and Explainable AI.
 </p>
