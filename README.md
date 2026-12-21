@@ -40,6 +40,15 @@ To build an integrated AI research platform that combines:
 
 ---
 
+<img width="1458" height="822" alt="Screenshot 2026-12-21 045933" src="https://github.com/user-attachments/assets/60c42339-e166-4ba3-9325-a6998932a463" />
+
+<img width="1845" height="931" alt="Screenshot 2026-12-21 045726" src="https://github.com/user-attachments/assets/76670507-ace6-4c35-b0de-83456037b8b9" />
+
+<img width="1537" height="757" alt="Screenshot 2026-12-21 050028" src="https://github.com/user-attachments/assets/557bdd26-f701-46ea-b66b-48b95b9718cb" />
+
+
+
+
 ## ✨ Key Features
 
 | Feature | Description |
